@@ -368,16 +368,44 @@ async function main() {
   });
 
   const conflictWords = [
-    { ko: "논란이 되다", ru: "становиться предметом споров", roman: "nollani doeda" },
-    { ko: "갈등이 생기다", ru: "возникать (о конфликте)", roman: "galdeungi saenggida" },
-    { ko: "이해관계가 다르다", ru: "иметь разные интересы", roman: "ihaegwangyega dareuda" },
+    {
+      ko: "논란이 되다",
+      ru: "становиться предметом споров",
+      roman: "nollani doeda",
+    },
+    {
+      ko: "갈등이 생기다",
+      ru: "возникать (о конфликте)",
+      roman: "galdeungi saenggida",
+    },
+    {
+      ko: "이해관계가 다르다",
+      ru: "иметь разные интересы",
+      roman: "ihaegwangyega dareuda",
+    },
     { ko: "갈등을 풀다", ru: "разрешать конфликт", roman: "galdeungeul pulda" },
-    { ko: "문제가 되다/안 되다", ru: "быть проблемой / не быть проблемой", roman: "munjega doeda/an doeda" },
-    { ko: "입장이 다르다", ru: "иметь разные позиции", roman: "ipjangi dareuda" },
+    {
+      ko: "문제가 되다/안 되다",
+      ru: "быть проблемой / не быть проблемой",
+      roman: "munjega doeda/an doeda",
+    },
+    {
+      ko: "입장이 다르다",
+      ru: "иметь разные позиции",
+      roman: "ipjangi dareuda",
+    },
     { ko: "요구하다", ru: "требовать, запрашивать", roman: "yoguhada" },
-    { ko: "반대에 부딪히다", ru: "сталкиваться с противодействием", roman: "bandaee budichida" },
+    {
+      ko: "반대에 부딪히다",
+      ru: "сталкиваться с противодействием",
+      roman: "bandaee budichida",
+    },
     { ko: "항의하다", ru: "протестовать, жаловаться", roman: "hanguihada" },
-    { ko: "해결책을 찾다", ru: "находить решение", roman: "haegyeolchaegeul chatda" },
+    {
+      ko: "해결책을 찾다",
+      ru: "находить решение",
+      roman: "haegyeolchaegeul chatda",
+    },
   ];
 
   await prisma.topic.upsert({
@@ -399,11 +427,27 @@ async function main() {
 
   const limitsCriticismWords = [
     { ko: "제한하다", ru: "ограничивать", roman: "jehanhada" },
-    { ko: "비난하다/비난을 받다", ru: "критиковать / подвергаться критике", roman: "binanhada/binaneul batda" },
-    { ko: "차별하다/차별을 받다", ru: "дискриминировать / подвергаться дискриминации", roman: "chabyeolhada/chabyeoreul batda" },
-    { ko: "불편을 겪다", ru: "испытывать неудобства", roman: "bulpyeoneul gyeokda" },
+    {
+      ko: "비난하다/비난을 받다",
+      ru: "критиковать / подвергаться критике",
+      roman: "binanhada/binaneul batda",
+    },
+    {
+      ko: "차별하다/차별을 받다",
+      ru: "дискриминировать / подвергаться дискриминации",
+      roman: "chabyeolhada/chabyeoreul batda",
+    },
+    {
+      ko: "불편을 겪다",
+      ru: "испытывать неудобства",
+      roman: "bulpyeoneul gyeokda",
+    },
     { ko: "피해를 입다", ru: "терпеть ущерб", roman: "pihaereul ipda" },
-    { ko: "양해를 구하다", ru: "просить понимания", roman: "yanghaereul guhada" },
+    {
+      ko: "양해를 구하다",
+      ru: "просить понимания",
+      roman: "yanghaereul guhada",
+    },
     { ko: "불가능하다", ru: "быть невозможным", roman: "bulganeunghada" },
     { ko: "불공평하다", ru: "быть несправедливым", roman: "bulgongpyeonghada" },
     { ko: "불성실하다", ru: "быть недобросовестным", roman: "bulseongsilhada" },
@@ -430,17 +474,33 @@ async function main() {
 
   const relationsDutiesWords = [
     { ko: "부양하다", ru: "содержать, обеспечивать", roman: "buyanghada" },
-    { ko: "효도하다", ru: "проявлять сыновнюю почтительность", roman: "hyodohada" },
+    {
+      ko: "효도하다",
+      ru: "проявлять сыновнюю почтительность",
+      roman: "hyodohada",
+    },
     { ko: "인내하다", ru: "терпеть", roman: "innaehada" },
     { ko: "순종하다", ru: "подчиняться, исполнять", roman: "sunjonghada" },
     { ko: "존중하다", ru: "уважать", roman: "jonjunghada" },
     { ko: "감당하다", ru: "справляться, выдерживать", roman: "gamdanghada" },
-    { ko: "공감하다", ru: "разделять чувства, соглашаться", roman: "gonggamhada" },
+    {
+      ko: "공감하다",
+      ru: "разделять чувства, соглашаться",
+      roman: "gonggamhada",
+    },
     { ko: "동등하다", ru: "быть равным", roman: "dongdeunghada" },
     { ko: "신뢰하다", ru: "доверять", roman: "sinroehada" },
     { ko: "병행하다", ru: "совмещать", roman: "byeonghaenghada" },
-    { ko: "가사를 분담하다", ru: "разделять обязанности по дому", roman: "gasareul bundamhada" },
-    { ko: "육아에 참여하다", ru: "участвовать в воспитании детей", roman: "yugae chamyeohada" },
+    {
+      ko: "가사를 분담하다",
+      ru: "разделять обязанности по дому",
+      roman: "gasareul bundamhada",
+    },
+    {
+      ko: "육아에 참여하다",
+      ru: "участвовать в воспитании детей",
+      roman: "yugae chamyeohada",
+    },
   ];
 
   await prisma.topic.upsert({
@@ -466,11 +526,31 @@ async function main() {
     { ko: "독신", ru: "холостяк, одинокий человек", roman: "doksin" },
     { ko: "비혼", ru: "сознательный отказ от брака", roman: "bihon" },
     { ko: "배우자", ru: "супруг(а)", roman: "baeuja" },
-    { ko: "결혼 적령기", ru: "подходящий возраст для брака", roman: "gyeolhon jeongnyeonggi" },
-    { ko: "지위가 향상되다", ru: "повышаться в статусе", roman: "jiwiga hyangsangdoeda" },
-    { ko: "사회 진출을 하다", ru: "выходить в общество, начинать карьеру", roman: "sahoe jinchureul hada" },
-    { ko: "인식이 바뀌다", ru: "меняться (о восприятии)", roman: "insigi bakkwida" },
-    { ko: "대우를 받다", ru: "получать хорошее обращение, признание", roman: "daeureul batda" },
+    {
+      ko: "결혼 적령기",
+      ru: "подходящий возраст для брака",
+      roman: "gyeolhon jeongnyeonggi",
+    },
+    {
+      ko: "지위가 향상되다",
+      ru: "повышаться в статусе",
+      roman: "jiwiga hyangsangdoeda",
+    },
+    {
+      ko: "사회 진출을 하다",
+      ru: "выходить в общество, начинать карьеру",
+      roman: "sahoe jinchureul hada",
+    },
+    {
+      ko: "인식이 바뀌다",
+      ru: "меняться (о восприятии)",
+      roman: "insigi bakkwida",
+    },
+    {
+      ko: "대우를 받다",
+      ru: "получать хорошее обращение, признание",
+      roman: "daeureul batda",
+    },
   ];
 
   await prisma.topic.upsert({
@@ -491,31 +571,81 @@ async function main() {
   });
 
   const idiomWords = [
-    { ko: "그림의 떡이다", ru: "недосягаемая мечта", roman: "geurimui tteogida" },
-    { ko: "작은 고추가 맵다", ru: "мал, да удал", roman: "jageun gochuga maepda" },
-    { ko: "하늘의 별 따기이다", ru: "очень трудно, почти невозможно", roman: "haneure byeol ttagida" },
-    { ko: "누워서 침 뱉기이다", ru: "навредить самому себе", roman: "nuwoseo chim baetgida" },
-    { ko: "티끌 모아 태산이다", ru: "копейка рубль бережет", roman: "tikkeul moa taesanida" },
-    { ko: "남의 떡이 더 커 보인다", ru: "у соседа трава зеленее", roman: "namui tteogi deo keo boinda" },
-    { ko: "미운 아이 떡 하나 더 준다", ru: "убить добротой", roman: "miun ai tteok hana deo junda" },
-    { ko: "호랑이도 제 말 하면 온다", ru: "легок на помине", roman: "horangido je mal hamyeon onda" },
-    { ko: "보기 좋은 떡이 먹기도 좋다", ru: "внешность важна", roman: "bogi joeun tteogi meokgido jota" },
-    { ko: "개구리 올챙이 적 생각 못 한다", ru: "зазнаться, забыть свои корни", roman: "gaeguri olchaengi jeok saenggak mot handa" },
-    { ko: "원숭이도 나무에서 떨어질 때가 있다", ru: "на старуху бывает проруха", roman: "wonsungido namueseo tteoreojil ttaega itda" },
-    { ko: "떡 줄 사람은 생각지도 않는데 김칫국부터 마신다", ru: "делить шкуру неубитого медведя", roman: "tteok jul sarameun saenggakjido anneunde gimchitgukbuteo masinda" },
+    {
+      ko: "그림의 떡이다",
+      ru: "недосягаемая мечта",
+      roman: "geurimui tteogida",
+    },
+    {
+      ko: "작은 고추가 맵다",
+      ru: "мал, да удал",
+      roman: "jageun gochuga maepda",
+    },
+    {
+      ko: "하늘의 별 따기이다",
+      ru: "очень трудно, почти невозможно",
+      roman: "haneure byeol ttagida",
+    },
+    {
+      ko: "누워서 침 뱉기이다",
+      ru: "навредить самому себе",
+      roman: "nuwoseo chim baetgida",
+    },
+    {
+      ko: "티끌 모아 태산이다",
+      ru: "копейка рубль бережет",
+      roman: "tikkeul moa taesanida",
+    },
+    {
+      ko: "남의 떡이 더 커 보인다",
+      ru: "у соседа трава зеленее",
+      roman: "namui tteogi deo keo boinda",
+    },
+    {
+      ko: "미운 아이 떡 하나 더 준다",
+      ru: "убить добротой",
+      roman: "miun ai tteok hana deo junda",
+    },
+    {
+      ko: "호랑이도 제 말 하면 온다",
+      ru: "легок на помине",
+      roman: "horangido je mal hamyeon onda",
+    },
+    {
+      ko: "보기 좋은 떡이 먹기도 좋다",
+      ru: "внешность важна",
+      roman: "bogi joeun tteogi meokgido jota",
+    },
+    {
+      ko: "개구리 올챙이 적 생각 못 한다",
+      ru: "зазнаться, забыть свои корни",
+      roman: "gaeguri olchaengi jeok saenggak mot handa",
+    },
+    {
+      ko: "원숭이도 나무에서 떨어질 때가 있다",
+      ru: "на старуху бывает проруха",
+      roman: "wonsungido namueseo tteoreojil ttaega itda",
+    },
+    {
+      ko: "떡 줄 사람은 생각지도 않는데 김칫국부터 마신다",
+      ru: "делить шкуру неубитого медведя",
+      roman: "tteok jul sarameun saenggakjido anneunde gimchitgukbuteo masinda",
+    },
   ];
 
   await prisma.topic.upsert({
     where: { id: "topic_idioms" },
     update: {
       title: "Идиомы и пословицы",
-      description: "Корейские пословицы и устойчивые выражения с понятным смыслом.",
+      description:
+        "Корейские пословицы и устойчивые выражения с понятным смыслом.",
       words: idiomWords,
     },
     create: {
       id: "topic_idioms",
       title: "Идиомы и пословицы",
-      description: "Корейские пословицы и устойчивые выражения с понятным смыслом.",
+      description:
+        "Корейские пословицы и устойчивые выражения с понятным смыслом.",
       kind: TopicKind.VOCABULARY,
       authorId: teacher.id,
       words: idiomWords,
@@ -525,7 +655,11 @@ async function main() {
   const characterAnimalWords = [
     { ko: "복을 받다", ru: "получать благословение", roman: "bogeul batda" },
     { ko: "벌을 받다", ru: "быть наказанным", roman: "beoreul batda" },
-    { ko: "욕심을 부리다", ru: "быть жадным, жадничать", roman: "yoksimeul burida" },
+    {
+      ko: "욕심을 부리다",
+      ru: "быть жадным, жадничать",
+      roman: "yoksimeul burida",
+    },
     { ko: "은혜를 갚다", ru: "отплатить за услугу", roman: "eunhyereul gapda" },
     { ko: "정직하다", ru: "быть честным", roman: "jeongjikhada" },
     { ko: "영리하다", ru: "быть умным, сообразительным", roman: "yeongnihada" },
@@ -533,7 +667,11 @@ async function main() {
     { ko: "곰 같다", ru: "быть похожим на медведя", roman: "gom gatda" },
     { ko: "양 같다", ru: "быть похожим на овцу", roman: "yang gatda" },
     { ko: "여우 같다", ru: "быть похожим на лису", roman: "yeou gatda" },
-    { ko: "청개구리 같다", ru: "делать всё наоборот, упрямиться", roman: "cheonggaeguri gatda" },
+    {
+      ko: "청개구리 같다",
+      ru: "делать всё наоборот, упрямиться",
+      roman: "cheonggaeguri gatda",
+    },
     { ko: "호랑이 같다", ru: "быть похожим на тигра", roman: "horangi gatda" },
   ];
 
@@ -569,7 +707,11 @@ async function main() {
     { ko: "주다", ru: "주시다, 드리다", roman: "jusida, deurida" },
     { ko: "먹다", ru: "드시다", roman: "deusida" },
     { ko: "아프다", ru: "편찮으시다", roman: "pyeonchaneusida" },
-    { ko: "데리고 가다/오다", ru: "모시고 가다/오다", roman: "mosigo gada/oda" },
+    {
+      ko: "데리고 가다/오다",
+      ru: "모시고 가다/오다",
+      roman: "mosigo gada/oda",
+    },
     { ko: "만나다", ru: "뵈다, 뵙다", roman: "boeda, boepda" },
     { ko: "묻다", ru: "여쭈다, 여쭙다", roman: "yeojjuda, yeojjupda" },
     { ko: "있다", ru: "계시다, 있으시다", roman: "gyesida, isseusida" },
@@ -580,13 +722,15 @@ async function main() {
     where: { id: "topic_honorifics" },
     update: {
       title: "Уважительное обращение",
-      description: "Обычная форма → уважительная. Ученик учит вежливый вариант.",
+      description:
+        "Обычная форма → уважительная. Ученик учит вежливый вариант.",
       words: honorificWords,
     },
     create: {
       id: "topic_honorifics",
       title: "Уважительное обращение",
-      description: "Обычная форма → уважительная. Ученик учит вежливый вариант.",
+      description:
+        "Обычная форма → уважительная. Ученик учит вежливый вариант.",
       kind: TopicKind.VOCABULARY,
       authorId: teacher.id,
       words: honorificWords,
@@ -607,6 +751,292 @@ async function main() {
       kind: TopicKind.VOCABULARY,
       authorId: teacher.id,
       words: euIrregularWords,
+    },
+  });
+
+  // 1. 공부 관련 어휘 1 — Слова, связанные с учебой 1
+  const studyVocabulary1Words = [
+    { ko: "필기하다", ru: "писать, делать записи", roman: "pilgihada" },
+    { ko: "적다", ru: "записывать", roman: "jeokda" },
+    {
+      ko: "요약하다",
+      ru: "суммировать, делать краткий обзор",
+      roman: "yoyakhada",
+    },
+    { ko: "밑줄을 긋다", ru: "подчёркивать", roman: "mitjureul geutda" },
+    { ko: "외우다", ru: "заучивать наизусть", roman: "oeuda" },
+    { ko: "암기하다", ru: "заучивать, зубрить", roman: "amgihada" },
+    { ko: "반복하다", ru: "повторять", roman: "banbokhada" },
+  ];
+
+  await prisma.topic.upsert({
+    where: { id: "topic_study_vocabulary_1" },
+    update: {
+      title: "공부 관련 어휘 1",
+      description:
+        "Слова, связанные с учебой: конспектирование, повторение, запоминание.",
+      words: studyVocabulary1Words,
+    },
+    create: {
+      id: "topic_study_vocabulary_1",
+      title: "공부 관련 어휘 1",
+      description:
+        "Слова, связанные с учебой: конспектирование, повторение, запоминание.",
+      kind: TopicKind.VOCABULARY,
+      authorId: teacher.id,
+      words: studyVocabulary1Words,
+    },
+  });
+
+  // 2. 공부 관련 어휘 2 — Наречия
+  const studyVocabulary2Words = [
+    { ko: "빼짐없이", ru: "без исключений, полностью", roman: "ppaejimeopsi" },
+    { ko: "자세히", ru: "подробно, детально", roman: "jasehi" },
+    { ko: "틈틈이", ru: "в свободное время, урывками", roman: "teumteumi" },
+    { ko: "꼬박꼬박", ru: "регулярно, исправно", roman: "kkobakkkobak" },
+    {
+      ko: "대충대충",
+      ru: "небрежно, поверхностно, «спустя рукава»",
+      roman: "daechungdaechung",
+    },
+  ];
+
+  await prisma.topic.upsert({
+    where: { id: "topic_study_vocabulary_2" },
+    update: {
+      title: "공부 관련 어휘 2",
+      description:
+        "Наречия, связанные с учебой: как именно выполняется работа.",
+      words: studyVocabulary2Words,
+    },
+    create: {
+      id: "topic_study_vocabulary_2",
+      title: "공부 관련 어휘 2",
+      description:
+        "Наречия, связанные с учебой: как именно выполняется работа.",
+      kind: TopicKind.VOCABULARY,
+      authorId: teacher.id,
+      words: studyVocabulary2Words,
+    },
+  });
+
+  // 3. 성공 관련 어휘 — Слова, связанные с успехом
+  const successWords = [
+    {
+      ko: "도전하다",
+      ru: "бросать вызов, пробовать силы",
+      roman: "dojeonhada",
+    },
+    { ko: "성공하다", ru: "добиваться успеха", roman: "seonggonghada" },
+    { ko: "포기하다", ru: "сдаваться, отказываться", roman: "pogihada" },
+    { ko: "그만두다", ru: "прекращать, бросать", roman: "geumanduda" },
+    { ko: "실패하다", ru: "терпеть неудачу", roman: "silpaehada" },
+  ];
+
+  await prisma.topic.upsert({
+    where: { id: "topic_success" },
+    update: {
+      title: "성공 관련 어휘",
+      description: "Слова, связанные с успехом: вызов, успех, отказ и неудача.",
+      words: successWords,
+    },
+    create: {
+      id: "topic_success",
+      title: "성공 관련 어휘",
+      description: "Слова, связанные с успехом: вызов, успех, отказ и неудача.",
+      kind: TopicKind.VOCABULARY,
+      authorId: teacher.id,
+      words: successWords,
+    },
+  });
+
+  // 4. 준비 관련 어휘 — Слова, связанные с подготовкой
+  const preparationWords = [
+    { ko: "제대로", ru: "как следует, должным образом", roman: "jedaero" },
+    { ko: "미리미리", ru: "заранее", roman: "mirimiri" },
+    {
+      ko: "차근차근",
+      ru: "постепенно, шаг за шагом, методично",
+      roman: "chageunchageun",
+    },
+    { ko: "저절로", ru: "само собой, естественно", roman: "jeojeollo" },
+    { ko: "꾸준히", ru: "постоянно, упорно", roman: "kkujunhi" },
+  ];
+
+  await prisma.topic.upsert({
+    where: { id: "topic_preparation" },
+    update: {
+      title: "준비 관련 어휘",
+      description:
+        "Слова, связанные с подготовкой: как готовиться и действовать.",
+      words: preparationWords,
+    },
+    create: {
+      id: "topic_preparation",
+      title: "준비 관련 어휘",
+      description:
+        "Слова, связанные с подготовкой: как готовиться и действовать.",
+      kind: TopicKind.VOCABULARY,
+      authorId: teacher.id,
+      words: preparationWords,
+    },
+  });
+
+  // 5. 적성 관련 어휘 — Слова, связанные со склонностями/способностями
+  const aptitudeWords = [
+    { ko: "소질", ru: "склонность, задатки", roman: "sojil" },
+    { ko: "재능", ru: "талант, дарование", roman: "jaeneung" },
+    { ko: "능력", ru: "способность, умение", roman: "neungnyeok" },
+    { ko: "실력", ru: "навык, практическое умение", roman: "sillyeok" },
+    {
+      ko: "기르다",
+      ru: "развивать, воспитывать, выращивать",
+      roman: "gireuda",
+    },
+    {
+      ko: "타고나다",
+      ru: "родиться с чем-либо, быть прирождённым",
+      roman: "tagonada",
+    },
+    {
+      ko: "뛰어나다",
+      ru: "быть выдающимся, превосходным",
+      roman: "ttwieonada",
+    },
+  ];
+
+  await prisma.topic.upsert({
+    where: { id: "topic_aptitude" },
+    update: {
+      title: "적성 관련 어휘",
+      description: "Слова, связанные со склонностями и способностями.",
+      words: aptitudeWords,
+    },
+    create: {
+      id: "topic_aptitude",
+      title: "적성 관련 어휘",
+      description: "Слова, связанные со склонностями и способностями.",
+      kind: TopicKind.VOCABULARY,
+      authorId: teacher.id,
+      words: aptitudeWords,
+    },
+  });
+
+  // 6. 진로 관련 어휘 — Слова, связанные с выбором карьерного пути
+  const careerWords = [
+    {
+      ko: "상담하다",
+      ru: "консультироваться, советоваться",
+      roman: "sangdamhada",
+    },
+    { ko: "고민하다", ru: "переживать, ломать голову", roman: "gominhada" },
+    { ko: "수정하다", ru: "корректировать, исправлять", roman: "sujeonghada" },
+    { ko: "바꾸다", ru: "менять", roman: "bakkuda" },
+    { ko: "정하다", ru: "определять, устанавливать", roman: "jeonghada" },
+    { ko: "결정하다", ru: "принимать решение", roman: "gyeoljeonghada" },
+    { ko: "선택하다", ru: "выбирать", roman: "seontaekhada" },
+  ];
+
+  await prisma.topic.upsert({
+    where: { id: "topic_career" },
+    update: {
+      title: "진로 관련 어휘",
+      description: "Слова, связанные с выбором карьерного пути.",
+      words: careerWords,
+    },
+    create: {
+      id: "topic_career",
+      title: "진로 관련 어휘",
+      description: "Слова, связанные с выбором карьерного пути.",
+      kind: TopicKind.VOCABULARY,
+      authorId: teacher.id,
+      words: careerWords,
+    },
+  });
+
+  // 7. 자기 개발 관련 표현 — Выражения, связанные с саморазвитием
+  const selfDevelopmentExpressions = [
+    {
+      ko: "장점을 살리다",
+      ru: "использовать свои сильные стороны",
+      roman: "jangjeomeul sallida",
+    },
+    {
+      ko: "단점을 보완하다",
+      ru: "компенсировать недостатки",
+      roman: "danjeomeul bowanhada",
+    },
+    {
+      ko: "자기 계발을 하다",
+      ru: "заниматься саморазвитием",
+      roman: "jagi gyebareul hada",
+    },
+    {
+      ko: "자격증/면허증을 따다",
+      ru: "получать сертификат/лицензию",
+      roman: "jagyeokjeung/myeonheojeungeul ttada",
+    },
+    {
+      ko: "자격/조건을 갖추다",
+      ru: "обладать квалификацией/соответствовать условиям",
+      roman: "jagyeok/jogeoneul gatchuda",
+    },
+  ];
+
+  await prisma.topic.upsert({
+    where: { id: "topic_self_development_expressions" },
+    update: {
+      title: "자기 개발 관련 표현",
+      description:
+        "Выражения, связанные с саморазвитием и развитием сильных сторон.",
+      words: selfDevelopmentExpressions,
+    },
+    create: {
+      id: "topic_self_development_expressions",
+      title: "자기 개발 관련 표현",
+      description:
+        "Выражения, связанные с саморазвитием и развитием сильных сторон.",
+      kind: TopicKind.VOCABULARY,
+      authorId: teacher.id,
+      words: selfDevelopmentExpressions,
+    },
+  });
+
+  // 8. 자기 계발 관련 어휘 — Слова, связанные с саморазвитием
+  const selfDevelopmentWords = [
+    { ko: "집중력", ru: "концентрация внимания", roman: "jipjungnyeok" },
+    { ko: "기억력", ru: "память", roman: "gieongnyeok" },
+    { ko: "이해력", ru: "способность понимать", roman: "ihaeryeok" },
+    { ko: "창의력", ru: "творческие способности", roman: "changeuinyeok" },
+    { ko: "상상력", ru: "воображение", roman: "sangsangnyeok" },
+    { ko: "풍부하다", ru: "быть богатым, изобильным", roman: "pungbuhada" },
+    { ko: "뛰어나다", ru: "быть выдающимся", roman: "ttwieonada" },
+    {
+      ko: "부족하다",
+      ru: "не хватать, быть недостаточным",
+      roman: "bujokhada",
+    },
+    {
+      ko: "떨어지다",
+      ru: "падать, снижаться, не хватать",
+      roman: "tteoreojida",
+    },
+  ];
+
+  await prisma.topic.upsert({
+    where: { id: "topic_self_development_vocabulary" },
+    update: {
+      title: "자기 계발 관련 어휘",
+      description: "Слова, связанные с саморазвитием: способности и их оценка.",
+      words: selfDevelopmentWords,
+    },
+    create: {
+      id: "topic_self_development_vocabulary",
+      title: "자기 계발 관련 어휘",
+      description: "Слова, связанные с саморазвитием: способности и их оценка.",
+      kind: TopicKind.VOCABULARY,
+      authorId: teacher.id,
+      words: selfDevelopmentWords,
     },
   });
 
